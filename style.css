@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url(assets/fonts/Inter-VariableFont_slntwght.ttf);
+  font-weight: 100 900;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: hsl(0, 0%, 8%);
+  height: 100vh;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: 400px;
+  padding: 32px;
+  background-color: hsl(0, 0%, 12%);
+  border-radius: 12px;
+}
+
+.container img {
+  height: 85px;
+  width: 85px;
+  border-radius: 50%;
+  display: block;
+  margin-inline: auto;
+  margin-bottom: 2rem;
+}
+
+.container h2 {
+  text-align: center;
+  color: white;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+.container h2 span {
+  display: block;
+  color: hsl(75, 94%, 57%);
+  font-size: 0.9rem;
+  margin-top: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.container p {
+  text-align: center;
+  color: hsl(0, 0%, 100%);
+  font-size: 0.9rem;
+  font-weight: 400;
+  margin-top: 32px;
+}
+
+.links {
+  margin-top: 32px;
+}
+
+ul li {
+  background-color: hsl(0, 0%, 20%);
+  border-radius: 10px;
+  margin: 16px;
+  text-align: center;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+ul li:hover {
+  background-color: hsl(75, 94%, 57%);
+}
+
+ul li a {
+  color: hsl(0, 0%, 100%);
+}
